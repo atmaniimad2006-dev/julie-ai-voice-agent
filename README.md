@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/Groq-LLaMA_3.1-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq">
   <img src="https://img.shields.io/badge/Architecture-RAG--like_Context_Injection-blueviolet?style=for-the-badge" alt="RAG">
   <img src="https://img.shields.io/badge/Safety-Pre_%26_Post--LLM_Guardrails-brightgreen?style=for-the-badge" alt="Safety">
+  <a href="https://github.com/atmaniimad2006-dev/julie-ai-voice-agent/actions"><img src="https://img.shields.io/github/actions/workflow/status/atmaniimad2006-dev/julie-ai-voice-agent/ci.yml?branch=main&style=for-the-badge" alt="CI Status"></a>
 </p>
 
 ---
